@@ -1,0 +1,11 @@
+.idea/
+.vscode/
+node_modules/
+.gitignore
+index.html
+vite.config.ts
+vite-env.d.ts
+tsconfig.json
+tsconfig.app.json
+tsconfig.node.json
+
